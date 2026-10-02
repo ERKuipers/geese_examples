@@ -1,0 +1,14 @@
+name: geo-processing
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12
+  - rasterio
+  - geopandas
+  - pyproj
+  - shapely
+  - numpy
+  - pandas
+  - requests
